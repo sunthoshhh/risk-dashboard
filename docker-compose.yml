@@ -1,0 +1,13 @@
+# Local container run. For the AWS platform use the same image with the env vars from docs/DEPLOYMENT.md.
+services:
+  app:
+    build: .
+    ports: ["8080:8080"]
+    env_file: .env          # APP_ENV/SESSION_SECRET/etc. -- see .env.example
+    environment:
+      APP_ENV: production
+      COOKIE_SECURE: "false"   # set true behind HTTPS
+    volumes:
+      - ba-data:/data
+volumes:
+  ba-data:

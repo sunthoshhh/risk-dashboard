@@ -1,0 +1,73 @@
+DEMO SCRIPT (about 6 minutes)
+
+Before you start: sign in as admin with the password demo. Everything on screen is sample data, and the AI wording is a mock-up, so no real model runs behind it.
+
+
+PART 1: THE DASHBOARD (about 3 minutes)
+
+Start here.
+"This is one login for everything. The risk dashboard is the home page, and the tools for writing assessments sit right next to it in the menu."
+
+The menu bar.
+"Dashboard, BA Generation and BA Library on the left, and on the right you can see who's signed in and sign out. Every page is behind this same login."
+
+The heatmap.
+"Each dot is an audit project. Impact runs left to right and likelihood runs bottom to top, so red in the top right corner is where we worry most. If a dot has a number on it, that means a few projects share the same spot. Click it and you can pick one. Hover over any dot and you get the project's rating and scores."
+
+The audit cycle donut.
+"This shows how often we've planned to audit our projects. Most of them, about two thirds, are on a three year cycle. The rest are on two, four or five years."
+
+The AI commentary.
+"Nobody wants to read every chart, so this gives a short written summary. It's collapsed to five headings and you open the ones you care about."
+Open them one at a time as you talk:
+Main changes: what moved since last year. For example, Accounts Payable went up by 28 points, and four projects moved up a rating band.
+High risk: which projects are Very High or High, and where the controls still need work.
+Incidents: how many we've had, and the ones still being investigated.
+Stand-outs: the single biggest risk and the open high-severity findings.
+What went well: scores that dropped, and the low-risk projects with solid controls.
+
+Suggested audit cycle changes.
+"This is where the heatmap turns into a planning decision. Each row shows the project, the grade its current audit cycle was set for, that cycle in years, the grade it has now, and the cycle we suggest. Accounts Payable was planned as Medium on a 3 year cycle, but it's Very High now, so the suggestion is 1 year. Click a line and you land on that project."
+
+The project page. Click Accounts Payable.
+"At the top you get the rating, impact, likelihood, how good the controls are, and how many risk areas were assessed."
+"The forecast chart shows the last four years of impact in blue and likelihood in orange. The dashed lines are next year's forecast for each one, and the shaded box is the range we expect."
+"The bar chart shows which risk areas add the most to the score. Click any bar to go into that area."
+"Below that are five short notes: the overview, what's driving the rating, the control environment, what the audit should look at, and what management should focus on."
+"The table at the bottom compares each area's score across three years, with an arrow for the direction. 'View full history' shows how the wording of each risk changed over time."
+
+The risk detail page. Click Process Management.
+"Here you see impact, likelihood, and the inherent and residual ratings. Under that are the incidents and audit findings behind the score, and the commentary. 'Compare with previous BAs' takes you to that risk's history."
+
+
+PART 2: BA GENERATION (about 3 minutes)
+
+Start here.
+"There's one page for all the assessments. Nobody clicks generate. As soon as a business unit has its DSA and its audit findings in storage, the assessment is generated for them."
+
+The list.
+"Every function is on one page. At the top are small counts for each status: Created, In review, Finalised and Error. Click a count to filter by it. The table shows the function, its owner, its status, when it was last modified and who modified it. The filters let me narrow by status, owner, who modified it, department, or a date range. There's a small toggle at the top right to switch to a board, which is the same list split into one column per status."
+"Error means something is missing. Hover the badge and it tells you what."
+
+Open a BA.
+"Click the function name. All ten risk categories are already written and already reviewed, so there's nothing to tick. Any field can be edited right there and it saves as you type. Each field is tagged either 'AI generated' or 'Edited by auditor'. The summary table at the top shows the ratings and an up or down arrow against last year's BA, and you can show last year's assessment alongside."
+"If you want to start over, there is a button on the BA page to regenerate it from the stored documents."
+
+Fix an Error one.
+"Procurement has no DSA. I click its name, which opens a page showing exactly what is missing, then 'Upload DSA' and choose the file. It's saved into the storage bucket under the year, the unit and the document type, so the bucket stays up to date. As soon as both documents are there, the assessment generates by itself and I land straight on it."
+
+Mass upload for a new year.
+"For the start of a new year there's a separate Document Upload page. I pick the year, drop in all the DSAs and audit findings at once, and it matches each file to a function by its file name. The table shows what each file is and which function it belongs to, and there's a toggle to show the full storage path. Anything it can't match, or that is for the wrong year, is listed with the reason and isn't stored. As soon as a function has both documents, its assessment is generated."
+
+Finalise.
+"When the auditor is happy, finalising locks the assessment, gives it a reference number like BA-0001 for 2026, and produces the Word and Excel versions."
+
+To close.
+"Final assessments feed back into the dashboard, so next year's comparison and the audit cycle suggestions come from the same source."
+
+
+IF SOMEONE ASKS
+
+The AI text and the incident numbers here are sample data. In the real system, generation would only use the organisation's own internal model.
+
+Admins have a Settings page for the definitions, rating scales, priority matrix, reference number format and the Word template.
